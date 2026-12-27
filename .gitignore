@@ -1,0 +1,6 @@
+data/monthly/
+data/raw/
+data/ntmetro/
+data/ntmetro_summary.json
+__pycache__/
+.DS_Store
